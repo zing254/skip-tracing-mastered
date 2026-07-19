@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Internal debt-collection tool — not for public indexing.

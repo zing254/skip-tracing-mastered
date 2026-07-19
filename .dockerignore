@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.env
+.env.local
+.pglite
+*.log
+Dockerfile
+docker-compose.yml
+README.md
+.vscode
+.idea
+coverage
+__tests__
